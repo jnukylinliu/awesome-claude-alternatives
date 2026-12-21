@@ -1,0 +1,17 @@
+name: "Correct an entry / 纠正条目"
+description: "Report a stale claim, broken link or migration issue. / 报告过期描述、失效链接或迁移问题。"
+title: "[Fix] "
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: "Entry or guide / 条目或指南"
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: "Problem and proposed correction / 问题和建议"
+      description: "Add a source or steps to reproduce. Remove secrets and private data. / 请附来源或复现步骤，删除密钥和隐私数据。"
+    validations:
+      required: true

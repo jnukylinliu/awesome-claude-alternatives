@@ -1,0 +1,29 @@
+name: "Suggest a project / 推荐项目"
+description: "Show a workflow that can run without Claude. / 说明如何在不用 Claude 的情况下完成任务。"
+title: "[Add] "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: "Name and official URL / 项目名与官网"
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: "What task does it replace? / 能替代哪项任务？"
+      description: "Give a non-Anthropic setup and one limitation. / 说明无需 Anthropic 的用法及一项限制。"
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: "First-party documentation or source / 官方文档或源码"
+    validations:
+      required: true
+  - type: input
+    id: disclosure
+    attributes:
+      label: "Your connection to the project, if any / 与项目的关系，没有请填无"
+    validations:
+      required: true
